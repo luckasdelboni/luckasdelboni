@@ -1,12 +1,172 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" aria-hidden="true">
-<defs><linearGradient id="casco" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9d979a"/></linearGradient>
-<linearGradient id="chama" gradientUnits="userSpaceOnUse" x1="-10" y1="0" x2="-28" y2="0"><stop stop-color="#fff"/><stop offset=".35" stop-color="#f0bd98"/><stop offset="1" stop-color="#d9824a" stop-opacity="0"/></linearGradient>
-<linearGradient id="rastro" gradientUnits="userSpaceOnUse" x1="-110" y1="0" x2="-12" y2="0"><stop stop-color="#d9824a" stop-opacity="0"/><stop offset="1" stop-color="#d9824a" stop-opacity=".8"/></linearGradient><clipPath id="moldura"><rect width="1200" height="70" rx="14"/></clipPath></defs>
-<g clip-path="url(#moldura)"><rect width="1200" height="70" fill="#0f0d0e"/>
-<path d="M35.705 -2.4499999999999993Q35.705 5.731 43.885999999999996 5.731Q35.705 5.731 35.705 13.911999999999999Q35.705 5.731 27.524 5.731Q35.705 5.731 35.705 -2.4499999999999993Z" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.399s" begin="-1.385s" repeatCount="indefinite"/></path><circle cx="811.462" cy="14.065" r="1.583" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.025s" begin="-1.4s" repeatCount="indefinite"/></circle><circle cx="1161.365" cy="62.053" r="3.39" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.277s" begin="-3.888s" repeatCount="indefinite"/></circle><circle cx="664.41" cy="43.382" r="2.217" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.269s" begin="-1.074s" repeatCount="indefinite"/></circle><circle cx="630.56" cy="36" r="2.783" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.373s" begin="-2.203s" repeatCount="indefinite"/></circle><circle cx="871.804" cy="23.81" r="1.529" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.42s" begin="-0.22s" repeatCount="indefinite"/></circle><circle cx="801.593" cy="68.639" r="1.518" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.812s" begin="-0.607s" repeatCount="indefinite"/></circle><circle cx="46.941" cy="31.206" r="2.731" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.695s" begin="-1.931s" repeatCount="indefinite"/></circle><circle cx="1018.721" cy="2.59" r="3.241" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.342s" begin="-2.363s" repeatCount="indefinite"/></circle><path d="M409.059 5.895Q409.059 14.442 417.60600000000005 14.442Q409.059 14.442 409.059 22.989Q409.059 14.442 400.512 14.442Q409.059 14.442 409.059 5.895Z" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.551s" begin="-1.324s" repeatCount="indefinite"/></path><circle cx="794.175" cy="5.65" r="3.353" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.257s" begin="-0.088s" repeatCount="indefinite"/></circle><circle cx="1090.706" cy="17.1" r="1.568" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.409s" begin="-3.943s" repeatCount="indefinite"/></circle><circle cx="747.921" cy="17.853" r="2.201" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.454s" begin="-2.303s" repeatCount="indefinite"/></circle><circle cx="500.575" cy="67.429" r="3.416" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.283s" begin="-4.632s" repeatCount="indefinite"/></circle><circle cx="61.565" cy="18.786" r="2.578" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.011s" begin="-0.505s" repeatCount="indefinite"/></circle><circle cx="699.94" cy="16.899" r="2.722" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="3.579s" begin="-3.008s" repeatCount="indefinite"/></circle><circle cx="424.046" cy="7.977" r="1.976" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.686s" begin="-0.132s" repeatCount="indefinite"/></circle><circle cx="1100.594" cy="51.244" r="3.167" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.629s" begin="-0.319s" repeatCount="indefinite"/></circle><path d="M732.186 50.494Q732.186 61.196 742.888 61.196Q732.186 61.196 732.186 71.898Q732.186 61.196 721.484 61.196Q732.186 61.196 732.186 50.494Z" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.53s" begin="-0.918s" repeatCount="indefinite"/></path><circle cx="928.875" cy="46.306" r="1.577" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.806s" begin="-0.773s" repeatCount="indefinite"/></circle><circle cx="1031.488" cy="58.999" r="1.726" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.477s" begin="-2.244s" repeatCount="indefinite"/></circle><circle cx="536.044" cy="52.089" r="2.028" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.596s" begin="-0.388s" repeatCount="indefinite"/></circle><circle cx="115.911" cy="29.804" r="2.825" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.747s" begin="-4.716s" repeatCount="indefinite"/></circle><circle cx="1094.462" cy="59.824" r="2.161" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.951s" begin="-3.383s" repeatCount="indefinite"/></circle><circle cx="902.033" cy="50.873" r="2.781" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.037s" begin="-2.836s" repeatCount="indefinite"/></circle><circle cx="708.003" cy="12.394" r="2.958" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.529s" begin="-1.145s" repeatCount="indefinite"/></circle><circle cx="447.895" cy="9.849" r="1.934" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.408s" begin="-1.961s" repeatCount="indefinite"/></circle><path d="M1044.9 40.513999999999996Q1044.9 49.108 1053.4940000000001 49.108Q1044.9 49.108 1044.9 57.702Q1044.9 49.108 1036.306 49.108Q1044.9 49.108 1044.9 40.513999999999996Z" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.964s" begin="-3.333s" repeatCount="indefinite"/></path><circle cx="971.095" cy="0.02" r="2.303" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.93s" begin="-0.896s" repeatCount="indefinite"/></circle><circle cx="24.506" cy="15.812" r="3.471" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="3.839s" begin="-2.288s" repeatCount="indefinite"/></circle><circle cx="755.973" cy="2.451" r="1.923" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="3.679s" begin="-3.519s" repeatCount="indefinite"/></circle><circle cx="118.039" cy="16.446" r="2.061" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.57s" begin="-4.327s" repeatCount="indefinite"/></circle><circle cx="190.937" cy="16.172" r="2.321" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.346s" begin="-5.268s" repeatCount="indefinite"/></circle><circle cx="324.082" cy="2.906" r="2.344" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.281s" begin="-1.965s" repeatCount="indefinite"/></circle><circle cx="1088.52" cy="44.089" r="2.846" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.84s" begin="-1.639s" repeatCount="indefinite"/></circle><circle cx="1067.536" cy="51.104" r="2.544" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2s" begin="-0.098s" repeatCount="indefinite"/></circle><path d="M572.787 13.755Q572.787 24.693 583.725 24.693Q572.787 24.693 572.787 35.631Q572.787 24.693 561.849 24.693Q572.787 24.693 572.787 13.755Z" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.882s" begin="-0.067s" repeatCount="indefinite"/></path><circle cx="1151.585" cy="63.231" r="2.526" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.09s" begin="-3.009s" repeatCount="indefinite"/></circle><circle cx="642.496" cy="47.963" r="2.143" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="5.315s" begin="-3.627s" repeatCount="indefinite"/></circle><circle cx="1131.722" cy="49.487" r="3.135" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.962s" begin="-3.478s" repeatCount="indefinite"/></circle><circle cx="1036.932" cy="6.87" r="2.317" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.146s" begin="-3.901s" repeatCount="indefinite"/></circle><circle cx="189.474" cy="51.726" r="2.554" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="3.263s" begin="-1.493s" repeatCount="indefinite"/></circle><circle cx="41.316" cy="46.518" r="2.416" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="2.267s" begin="-0.227s" repeatCount="indefinite"/></circle><circle cx="53.562" cy="12.864" r="2.899" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="4.264s" begin="-3.553s" repeatCount="indefinite"/></circle><circle cx="246.687" cy="3.888" r="1.621" fill="#fff"><animate attributeName="opacity" values=".3;1;.3" dur="3.572s" begin="-3.206s" repeatCount="indefinite"/></circle><g opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.639;0.889;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
-<animateMotion path="M-140 35C400 5 900 65 1340 35" keyPoints="0;0;1;1" keyTimes="0;0.639;0.889;1" calcMode="linear" rotate="auto" dur="18s" repeatCount="indefinite"/>
-<g transform="scale(1.7)"><rect x="-110" y="-1.2" width="98" height="2.4" fill="url(#rastro)"/>
-<path d="M-10-3Q-30 0-10 3Z" fill="url(#chama)"><animate attributeName="d" values="M-10-3Q-30 0-10 3Z;M-10-3Q-23 0-10 3Z;M-10-3Q-30 0-10 3Z" dur=".25s" repeatCount="indefinite"/></path>
-<path d="M3-4-11-13-8-3ZM3 4-11 13-8 3Z" fill="#d9824a"/>
-<path d="M18 0C10-7-2-6-10-4V4C-2 6 10 7 18 0Z" fill="url(#casco)"/>
-<ellipse cx="5" cy="0" rx="4.5" ry="2.6" fill="#1b2a44"/><ellipse cx="6.4" cy="-.9" rx="1.8" ry=".8" fill="#b4d7ff" opacity=".8"/></g></g></g></svg>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#9d979a"/>
+    </linearGradient>
+    <linearGradient id="chama" gradientUnits="userSpaceOnUse" x1="-10" y1="0" x2="-28" y2="0">
+      <stop stop-color="#fff"/>
+      <stop offset=".35" stop-color="#f0bd98"/>
+      <stop offset="1" stop-color="#d9824a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rastro" gradientUnits="userSpaceOnUse" x1="-110" y1="0" x2="-12" y2="0">
+      <stop stop-color="#d9824a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d9824a" stop-opacity=".8"/>
+    </linearGradient>
+    <clipPath id="moldura">
+      <rect width="1200" height="70" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#moldura)">
+    <rect width="1200" height="70" fill="#0f0d0e"/>
+    <path d="M35.705 -2.4499999999999993Q35.705 5.731 43.885999999999996 5.731Q35.705 5.731 35.705 13.911999999999999Q35.705 5.731 27.524 5.731Q35.705 5.731 35.705 -2.4499999999999993Z" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.399s" begin="-1.385s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="811.462" cy="14.065" r="1.583" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.025s" begin="-1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1161.365" cy="62.053" r="3.39" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.277s" begin="-3.888s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="664.41" cy="43.382" r="2.217" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.269s" begin="-1.074s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="630.56" cy="36" r="2.783" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.373s" begin="-2.203s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="871.804" cy="23.81" r="1.529" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.42s" begin="-0.22s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="801.593" cy="68.639" r="1.518" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.812s" begin="-0.607s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="46.941" cy="31.206" r="2.731" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.695s" begin="-1.931s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1018.721" cy="2.59" r="3.241" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.342s" begin="-2.363s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M409.059 5.895Q409.059 14.442 417.60600000000005 14.442Q409.059 14.442 409.059 22.989Q409.059 14.442 400.512 14.442Q409.059 14.442 409.059 5.895Z" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.551s" begin="-1.324s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="794.175" cy="5.65" r="3.353" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.257s" begin="-0.088s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090.706" cy="17.1" r="1.568" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.409s" begin="-3.943s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="747.921" cy="17.853" r="2.201" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.454s" begin="-2.303s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500.575" cy="67.429" r="3.416" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.283s" begin="-4.632s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="61.565" cy="18.786" r="2.578" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.011s" begin="-0.505s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="699.94" cy="16.899" r="2.722" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.579s" begin="-3.008s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="424.046" cy="7.977" r="1.976" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.686s" begin="-0.132s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100.594" cy="51.244" r="3.167" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.629s" begin="-0.319s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M732.186 50.494Q732.186 61.196 742.888 61.196Q732.186 61.196 732.186 71.898Q732.186 61.196 721.484 61.196Q732.186 61.196 732.186 50.494Z" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.53s" begin="-0.918s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="928.875" cy="46.306" r="1.577" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.806s" begin="-0.773s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1031.488" cy="58.999" r="1.726" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.477s" begin="-2.244s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="536.044" cy="52.089" r="2.028" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.596s" begin="-0.388s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="115.911" cy="29.804" r="2.825" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.747s" begin="-4.716s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1094.462" cy="59.824" r="2.161" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.951s" begin="-3.383s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="902.033" cy="50.873" r="2.781" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.037s" begin="-2.836s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="708.003" cy="12.394" r="2.958" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.529s" begin="-1.145s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="447.895" cy="9.849" r="1.934" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.408s" begin="-1.961s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M1044.9 40.513999999999996Q1044.9 49.108 1053.4940000000001 49.108Q1044.9 49.108 1044.9 57.702Q1044.9 49.108 1036.306 49.108Q1044.9 49.108 1044.9 40.513999999999996Z" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.964s" begin="-3.333s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="971.095" cy="0.02" r="2.303" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.93s" begin="-0.896s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="24.506" cy="15.812" r="3.471" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.839s" begin="-2.288s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="755.973" cy="2.451" r="1.923" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.679s" begin="-3.519s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="118.039" cy="16.446" r="2.061" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.57s" begin="-4.327s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="190.937" cy="16.172" r="2.321" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.346s" begin="-5.268s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="324.082" cy="2.906" r="2.344" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.281s" begin="-1.965s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1088.52" cy="44.089" r="2.846" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.84s" begin="-1.639s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1067.536" cy="51.104" r="2.544" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2s" begin="-0.098s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M572.787 13.755Q572.787 24.693 583.725 24.693Q572.787 24.693 572.787 35.631Q572.787 24.693 561.849 24.693Q572.787 24.693 572.787 13.755Z" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.882s" begin="-0.067s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="1151.585" cy="63.231" r="2.526" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.09s" begin="-3.009s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="642.496" cy="47.963" r="2.143" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="5.315s" begin="-3.627s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1131.722" cy="49.487" r="3.135" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.962s" begin="-3.478s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1036.932" cy="6.87" r="2.317" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.146s" begin="-3.901s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="189.474" cy="51.726" r="2.554" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.263s" begin="-1.493s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="41.316" cy="46.518" r="2.416" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.267s" begin="-0.227s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="53.562" cy="12.864" r="2.899" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="4.264s" begin="-3.553s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="246.687" cy="3.888" r="1.621" fill="#fff">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.572s" begin="-3.206s" repeatCount="indefinite"/>
+    </circle>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.639;0.889;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/>
+      <animateMotion path="M-140 35C400 5 900 65 1340 35" keyPoints="0;0;1;1" keyTimes="0;0.639;0.889;1" calcMode="linear" rotate="auto" dur="18s" repeatCount="indefinite"/>
+      <g transform="scale(1.7)">
+        <rect x="-110" y="-1.2" width="98" height="2.4" fill="url(#rastro)"/>
+        <path d="M-10-3Q-30 0-10 3Z" fill="url(#chama)">
+          <animate attributeName="d" values="M-10-3Q-30 0-10 3Z;M-10-3Q-23 0-10 3Z;M-10-3Q-30 0-10 3Z" dur=".25s" repeatCount="indefinite"/>
+        </path>
+        <path d="M3-4-11-13-8-3ZM3 4-11 13-8 3Z" fill="#d9824a"/>
+        <path d="M18 0C10-7-2-6-10-4V4C-2 6 10 7 18 0Z" fill="url(#casco)"/>
+        <ellipse cx="5" cy="0" rx="4.5" ry="2.6" fill="#1b2a44"/>
+        <ellipse cx="6.4" cy="-.9" rx="1.8" ry=".8" fill="#b4d7ff" opacity=".8"/>
+      </g>
+    </g>
+  </g>
+</svg>
