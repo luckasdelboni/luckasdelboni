@@ -1,4 +1,4 @@
-<img src="./assets/cabecalho.svg" width="100%" alt="Luckas Delboni">
+<img src="./assets/topo.svg" width="100%" alt="Luckas Delboni">
 
 ## Resumo profissional
 
@@ -6,7 +6,7 @@ Desenvolvedor Fluig com mais de quatro anos de experiência na criação de solu
 
 Já atuei com **escritórios de advocacia, offshores, empresas de consórcio, supermercados, construtoras e empresas do ramo agro**, adquirindo expertise em diferentes segmentos.
 
-<img src="./assets/divisoria.svg" width="100%" alt="">
+<img src="./assets/trecho1.svg" width="100%" alt="">
 
 ## Experiência profissional
 
@@ -34,7 +34,7 @@ Desenvolvimento de intranets empresariais e personalização de páginas iniciai
 ### Calendários em widgets
 Criação de widgets personalizados para exibição de calendários de eventos e tarefas.
 
-<img src="./assets/divisoria.svg" width="100%" alt="">
+<img src="./assets/trecho2.svg" width="100%" alt="">
 
 ## Habilidades técnicas
 
