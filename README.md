@@ -1,10 +1,4 @@
-<img src="./assets/cabecalho.svg" width="100%" alt="Luckas Delboni, D. Software">
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/luckas-delboni">
-    <img src="https://img.shields.io/badge/LinkedIn-d9824a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+<img src="./assets/cabecalho.svg" width="100%" alt="Luckas Delboni">
 
 ## Resumo profissional
 
@@ -50,7 +44,9 @@ Criação de widgets personalizados para exibição de calendários de eventos e
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="40" alt="React">&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40" alt="HTML5">&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="40" alt="CSS3">&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40" alt="C#">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40" alt="C#">&nbsp;
+  <img src="https://github.com/fluig.png" height="40" alt="Fluig" title="Fluig">&nbsp;
+  <img src="https://cdn.simpleicons.org/claude" height="40" alt="Claude" title="Claude (IA)">
 </p>
 
 **Outras habilidades:** Inteligência artificial (IA), automações com IA, Fluig BPM, ECM, Widgets, consultas SQL, REST APIs
