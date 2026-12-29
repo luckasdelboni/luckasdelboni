@@ -6,6 +6,8 @@ Desenvolvedor Fluig há mais de quatro anos, com foco em **automação de proces
 
 Já atuei com escritórios de advocacia, offshores, consórcios, supermercados, construtoras e agro.
 
+[LinkedIn](https://www.linkedin.com/in/luckas-delboni)
+
 <img src="./assets/trecho1.svg" width="100%" alt="">
 
 ## Experiência
