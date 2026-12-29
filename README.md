@@ -1,42 +1,25 @@
 <img src="./assets/topo.svg" width="100%" alt="Luckas Delboni">
 
-## Resumo profissional
+## Sobre
 
-Desenvolvedor Fluig com mais de quatro anos de experiência na criação de soluções para automação de processos, integração de sistemas e desenvolvimento de widgets personalizados. Trabalho também com **inteligência artificial (IA)** aplicada a automações e ao desenvolvimento de software.
+Desenvolvedor Fluig há mais de quatro anos, com foco em **automação de processos, integrações e inteligência artificial**.
 
-Já atuei com **escritórios de advocacia, offshores, empresas de consórcio, supermercados, construtoras e empresas do ramo agro**, adquirindo expertise em diferentes segmentos.
+Já atuei com escritórios de advocacia, offshores, consórcios, supermercados, construtoras e agro.
 
 <img src="./assets/trecho1.svg" width="100%" alt="">
 
-## Experiência profissional
+## Experiência
 
-### Desenvolvedor Fluig
+**Desenvolvedor Fluig**
 
-- Desenvolvimento e manutenção de soluções na plataforma Fluig.
-- Integração do Fluig com RM, Protheus e ClickSign.
-- Implementação de workflows personalizados (BPM, ECM).
-- Criação e otimização de consultas SQL.
-
-## Principais projetos
-
-### Processo de admissão integrado com RM
-Automação completa do processo de admissão com integração ao RM via SOAP, incluindo uma página pública para inserção de dados.
-
-### Cadastro de produtos e fornecedores
-Desenvolvimento de um sistema eficiente para cadastro de produtos e fornecedores no Fluig.
-
-### Planejamento e controle de produção
-Criação de dashboards e relatórios para monitoramento da produção em tempo real.
-
-### Intranets e páginas iniciais no Fluig
-Desenvolvimento de intranets empresariais e personalização de páginas iniciais.
-
-### Calendários em widgets
-Criação de widgets personalizados para exibição de calendários de eventos e tarefas.
+- **Processos:** workflows BPM e ECM, como a admissão integrada ao RM via SOAP, com página pública.
+- **Integrações:** Fluig com RM, Protheus e ClickSign, usando SQL e REST APIs.
+- **Interfaces:** widgets, intranets, páginas iniciais e calendários.
+- **Gestão:** cadastro de produtos e fornecedores, dashboards de produção em tempo real.
 
 <img src="./assets/trecho2.svg" width="100%" alt="">
 
-## Habilidades técnicas
+## Tecnologias
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" height="40" alt="JavaScript">&nbsp;
@@ -45,8 +28,5 @@ Criação de widgets personalizados para exibição de calendários de eventos e
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40" alt="HTML5">&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="40" alt="CSS3">&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40" alt="C#">&nbsp;
-  <img src="https://github.com/fluig.png" height="40" alt="Fluig" title="Fluig">&nbsp;
-  <img src="https://cdn.simpleicons.org/claude" height="40" alt="Claude" title="Claude (IA)">
+  <img src="https://github.com/fluig.png" height="40" alt="Fluig" title="Fluig">
 </p>
-
-**Outras habilidades:** Inteligência artificial (IA), automações com IA, Fluig BPM, ECM, Widgets, consultas SQL, REST APIs
